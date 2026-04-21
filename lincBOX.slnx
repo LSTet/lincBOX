@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="lincBOX/lincBOX.vcxproj" Id="3e8427db-15b7-497e-80b5-8ee759d2b1f5" />
-</Solution>
